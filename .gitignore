@@ -38,6 +38,8 @@ yarn-error.log*
 .env.test.local
 .env.production.local
 .env.keys
+.env
+.env.local
 !.env.stores
 
 # vercel
@@ -73,7 +75,3 @@ devcon/analyze/**
 # Claude planning docs (superpowers plans/specs) - local only, never push
 **/docs/superpowers/
 pretalx-webhook-plugin/
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
